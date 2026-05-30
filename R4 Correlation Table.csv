@@ -1,0 +1,97 @@
+Variable 1,Variable 2,Correlation
+"Income per
+person","Income per
+person",1.0
+"Internet
+users %","Income per
+person",0.8352890538765658
+"Mobile subs
+per 100","Income per
+person",0.5362110996739284
+"Broadband
+per 100","Income per
+person",0.7766503424708154
+"GDP growth
+%","Income per
+person",-0.27722779672377057
+Population,"Income per
+person",-0.055106320183645086
+"Income per
+person","Internet
+users %",0.8352890538765658
+"Internet
+users %","Internet
+users %",1.0
+"Mobile subs
+per 100","Internet
+users %",0.614978912910131
+"Broadband
+per 100","Internet
+users %",0.885762418061882
+"GDP growth
+%","Internet
+users %",-0.27920569605834805
+Population,"Internet
+users %",-0.044629745389053024
+"Income per
+person","Mobile subs
+per 100",0.5362110996739284
+"Internet
+users %","Mobile subs
+per 100",0.614978912910131
+"Mobile subs
+per 100","Mobile subs
+per 100",1.0
+"Broadband
+per 100","Mobile subs
+per 100",0.4511444471451441
+"GDP growth
+%","Mobile subs
+per 100",-0.12009351958158095
+Population,"Mobile subs
+per 100",-0.05475938300396027
+"Income per
+person","Broadband
+per 100",0.7766503424708154
+"Internet
+users %","Broadband
+per 100",0.885762418061882
+"Mobile subs
+per 100","Broadband
+per 100",0.4511444471451441
+"Broadband
+per 100","Broadband
+per 100",1.0
+"GDP growth
+%","Broadband
+per 100",-0.4143225626806196
+Population,"Broadband
+per 100",-0.027405361713773283
+"Income per
+person","GDP growth
+%",-0.27722779672377057
+"Internet
+users %","GDP growth
+%",-0.27920569605834805
+"Mobile subs
+per 100","GDP growth
+%",-0.12009351958158095
+"Broadband
+per 100","GDP growth
+%",-0.4143225626806196
+"GDP growth
+%","GDP growth
+%",1.0
+Population,"GDP growth
+%",0.08064090159130782
+"Income per
+person",Population,-0.055106320183645086
+"Internet
+users %",Population,-0.044629745389053024
+"Mobile subs
+per 100",Population,-0.05475938300396027
+"Broadband
+per 100",Population,-0.027405361713773283
+"GDP growth
+%",Population,0.08064090159130782
+Population,Population,1.0
